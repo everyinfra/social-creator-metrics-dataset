@@ -1,0 +1,174 @@
+{
+  "repo": "social-creator-metrics-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "tiktok_creators_videos_2026_12.parquet",
+      "rows": 134,
+      "bytes": 28073,
+      "columns": [
+        {
+          "column": "platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "topic_query",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "video_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_username",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "text",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "view_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "like_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "comment_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "share_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "collect_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "duration_sec",
+          "type": "BIGINT"
+        },
+        {
+          "column": "posted_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "column": "captured_at_utc",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        }
+      ],
+      "sample_rows": 134
+    },
+    {
+      "file": "youtube_creators_videos_2026_12.parquet",
+      "rows": 70,
+      "bytes": 10199,
+      "columns": [
+        {
+          "column": "platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "topic_query",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "video_id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_username",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_name",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author_url",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "view_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "like_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "comment_count",
+          "type": "BIGINT"
+        },
+        {
+          "column": "duration",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "posted_at",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        },
+        {
+          "column": "captured_at_utc",
+          "type": "TIMESTAMP WITH TIME ZONE"
+        }
+      ],
+      "sample_rows": 0
+    },
+    {
+      "file": "creator_engagement_benchmarks_2026_12.parquet",
+      "rows": 175,
+      "bytes": 5077,
+      "columns": [
+        {
+          "column": "platform",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "creator",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "sampled_videos",
+          "type": "BIGINT"
+        },
+        {
+          "column": "total_views",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "total_likes",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "total_comments",
+          "type": "DOUBLE"
+        },
+        {
+          "column": "like_rate_pct",
+          "type": "DOUBLE"
+        }
+      ],
+      "sample_rows": 0
+    }
+  ]
+}
