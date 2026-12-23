@@ -88,7 +88,7 @@ sample = pd.read_csv("data/sample_1k.csv")
 
 ## Weekly Rolling Snapshots & Live API Extension
 
-We refresh this repository on a recurring schedule via GitHub Actions. If your pipeline needs real-time or custom-filtered records beyond the static release, run `scripts/fetch_latest.py` with an [EveryInfra API key](https://everyinfra.com/?ref=g3-gh-creator-c&utm_source=github&utm_medium=dataset&utm_campaign=social-creator-metrics-dataset) (Fetch live creator profiles, video metrics, comments, transcripts, and hashtag trends across TikTok, YouTube, Instagram, and 156 platforms (1,595 APIs) from $0.50/1k records.).
+We refresh this repository on a recurring schedule via GitHub Actions. If your pipeline needs real-time or custom-filtered records beyond the static release, run `scripts/fetch_latest.py` with an [EveryInfra API key](https://everyinfra.com/?ref=g3-gh-creator-c&utm_source=github&utm_medium=dataset&utm_campaign=social-creator-metrics-dataset) (Fetch live creator profiles, video metrics, comments, transcripts, and hashtag trends across TikTok, YouTube, Instagram, and 156 platforms (1,595 APIs) from $0.56/1K records.).
 
 
 ---
